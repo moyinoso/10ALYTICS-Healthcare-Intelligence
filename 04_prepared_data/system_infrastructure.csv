@@ -1,0 +1,213 @@
+system_id,country_id,system_code,system_name,area_type,population_thousands,hospitals_count,iso3,country_name,who_region,income_group,is_oecd_member,is_eu_member,healthcare_model,population_millions,hospitals_per_100k,population_per_hospital
+1,1,GBR-R01,United Kingdom Region 01,Metropolitan,9133,152,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6642943173108506,60085.52631578947
+2,1,GBR-R02,United Kingdom Region 02,Urban,6850,114,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6642335766423357,60087.71929824561
+3,1,GBR-R03,United Kingdom Region 03,Mixed,4567,76,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6641121086052113,60092.10526315789
+4,1,GBR-R04,United Kingdom Region 04,Rural,2283,38,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6644765659220322,60078.94736842105
+5,1,GBR-R05,United Kingdom Region 05,Metropolitan,9133,152,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6642943173108506,60085.52631578947
+6,1,GBR-R06,United Kingdom Region 06,Urban,6850,114,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6642335766423357,60087.71929824561
+7,1,GBR-R07,United Kingdom Region 07,Mixed,4567,76,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6641121086052113,60092.10526315789
+8,1,GBR-R08,United Kingdom Region 08,Rural,2283,38,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6644765659220322,60078.94736842105
+9,1,GBR-R09,United Kingdom Region 09,Metropolitan,9133,152,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6642943173108506,60085.52631578947
+10,1,GBR-R10,United Kingdom Region 10,Urban,6850,114,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6642335766423357,60087.71929824561
+11,1,GBR-R11,United Kingdom Region 11,Mixed,4567,76,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6641121086052113,60092.10526315789
+12,1,GBR-R12,United Kingdom Region 12,Rural,2283,38,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5,1.6644765659220322,60078.94736842105
+13,2,IRL-R01,Ireland Region 01,Metropolitan,1060,19,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3,1.7924528301886793,55789.47368421053
+14,2,IRL-R02,Ireland Region 02,Urban,795,14,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3,1.761006289308176,56785.71428571428
+15,2,IRL-R03,Ireland Region 03,Mixed,530,10,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3,1.8867924528301887,53000.0
+16,2,IRL-R04,Ireland Region 04,Rural,265,5,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3,1.8867924528301887,53000.0
+17,2,IRL-R05,Ireland Region 05,Metropolitan,1060,19,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3,1.7924528301886793,55789.47368421053
+18,2,IRL-R06,Ireland Region 06,Urban,795,14,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3,1.761006289308176,56785.71428571428
+19,2,IRL-R07,Ireland Region 07,Mixed,530,10,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3,1.8867924528301887,53000.0
+20,2,IRL-R08,Ireland Region 08,Rural,265,5,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3,1.8867924528301887,53000.0
+21,3,FRA-R01,France Region 01,Metropolitan,13680,621,FRA,France,European Region,High income,True,True,Bismarck,68.4,4.5394736842105265,22028.985507246376
+22,3,FRA-R02,France Region 02,Urban,10260,466,FRA,France,European Region,High income,True,True,Bismarck,68.4,4.541910331384016,22017.16738197425
+23,3,FRA-R03,France Region 03,Mixed,6840,310,FRA,France,European Region,High income,True,True,Bismarck,68.4,4.5321637426900585,22064.516129032258
+24,3,FRA-R04,France Region 04,Rural,3420,155,FRA,France,European Region,High income,True,True,Bismarck,68.4,4.5321637426900585,22064.516129032258
+25,3,FRA-R05,France Region 05,Metropolitan,13680,621,FRA,France,European Region,High income,True,True,Bismarck,68.4,4.5394736842105265,22028.985507246376
+26,3,FRA-R06,France Region 06,Urban,10260,466,FRA,France,European Region,High income,True,True,Bismarck,68.4,4.541910331384016,22017.16738197425
+27,3,FRA-R07,France Region 07,Mixed,6840,310,FRA,France,European Region,High income,True,True,Bismarck,68.4,4.5321637426900585,22064.516129032258
+28,3,FRA-R08,France Region 08,Rural,3420,155,FRA,France,European Region,High income,True,True,Bismarck,68.4,4.5321637426900585,22064.516129032258
+29,4,DEU-R01,Germany Region 01,Metropolitan,16660,533,DEU,Germany,European Region,High income,True,True,Bismarck,83.3,3.199279711884754,31257.03564727955
+30,4,DEU-R02,Germany Region 02,Urban,12495,400,DEU,Germany,European Region,High income,True,True,Bismarck,83.3,3.201280512204882,31237.5
+31,4,DEU-R03,Germany Region 03,Mixed,8330,267,DEU,Germany,European Region,High income,True,True,Bismarck,83.3,3.2052821128451376,31198.501872659177
+32,4,DEU-R04,Germany Region 04,Rural,4165,133,DEU,Germany,European Region,High income,True,True,Bismarck,83.3,3.1932773109243695,31315.78947368421
+33,4,DEU-R05,Germany Region 05,Metropolitan,16660,533,DEU,Germany,European Region,High income,True,True,Bismarck,83.3,3.199279711884754,31257.03564727955
+34,4,DEU-R06,Germany Region 06,Urban,12495,400,DEU,Germany,European Region,High income,True,True,Bismarck,83.3,3.201280512204882,31237.5
+35,4,DEU-R07,Germany Region 07,Mixed,8330,267,DEU,Germany,European Region,High income,True,True,Bismarck,83.3,3.2052821128451376,31198.501872659177
+36,4,DEU-R08,Germany Region 08,Rural,4165,133,DEU,Germany,European Region,High income,True,True,Bismarck,83.3,3.1932773109243695,31315.78947368421
+37,5,NLD-R01,Netherlands Region 01,Metropolitan,3580,109,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9,3.0446927374301676,32844.036697247706
+38,5,NLD-R02,Netherlands Region 02,Urban,2685,82,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9,3.0540037243947857,32743.90243902439
+39,5,NLD-R03,Netherlands Region 03,Mixed,1790,55,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9,3.0726256983240225,32545.454545454544
+40,5,NLD-R04,Netherlands Region 04,Rural,895,27,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9,3.016759776536313,33148.148148148146
+41,5,NLD-R05,Netherlands Region 05,Metropolitan,3580,109,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9,3.0446927374301676,32844.036697247706
+42,5,NLD-R06,Netherlands Region 06,Urban,2685,82,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9,3.0540037243947857,32743.90243902439
+43,5,NLD-R07,Netherlands Region 07,Mixed,1790,55,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9,3.0726256983240225,32545.454545454544
+44,5,NLD-R08,Netherlands Region 08,Rural,895,27,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9,3.016759776536313,33148.148148148146
+45,6,AUT-R01,Austria Region 01,Metropolitan,1820,53,AUT,Austria,European Region,High income,True,True,Bismarck,9.1,2.912087912087912,34339.622641509435
+46,6,AUT-R02,Austria Region 02,Urban,1365,40,AUT,Austria,European Region,High income,True,True,Bismarck,9.1,2.9304029304029307,34125.0
+47,6,AUT-R03,Austria Region 03,Mixed,910,27,AUT,Austria,European Region,High income,True,True,Bismarck,9.1,2.9670329670329667,33703.7037037037
+48,6,AUT-R04,Austria Region 04,Rural,455,13,AUT,Austria,European Region,High income,True,True,Bismarck,9.1,2.857142857142857,35000.0
+49,6,AUT-R05,Austria Region 05,Metropolitan,1820,53,AUT,Austria,European Region,High income,True,True,Bismarck,9.1,2.912087912087912,34339.622641509435
+50,6,AUT-R06,Austria Region 06,Urban,1365,40,AUT,Austria,European Region,High income,True,True,Bismarck,9.1,2.9304029304029307,34125.0
+51,6,AUT-R07,Austria Region 07,Mixed,910,27,AUT,Austria,European Region,High income,True,True,Bismarck,9.1,2.9670329670329667,33703.7037037037
+52,6,AUT-R08,Austria Region 08,Rural,455,13,AUT,Austria,European Region,High income,True,True,Bismarck,9.1,2.857142857142857,35000.0
+53,7,CHE-R01,Switzerland Region 01,Metropolitan,1780,63,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9,3.539325842696629,28253.968253968254
+54,7,CHE-R02,Switzerland Region 02,Urban,1335,47,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9,3.5205992509363297,28404.255319148935
+55,7,CHE-R03,Switzerland Region 03,Mixed,890,31,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9,3.48314606741573,28709.677419354837
+56,7,CHE-R04,Switzerland Region 04,Rural,445,16,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9,3.595505617977528,27812.5
+57,7,CHE-R05,Switzerland Region 05,Metropolitan,1780,63,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9,3.539325842696629,28253.968253968254
+58,7,CHE-R06,Switzerland Region 06,Urban,1335,47,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9,3.5205992509363297,28404.255319148935
+59,7,CHE-R07,Switzerland Region 07,Mixed,890,31,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9,3.48314606741573,28709.677419354837
+60,7,CHE-R08,Switzerland Region 08,Rural,445,16,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9,3.595505617977528,27812.5
+61,8,SWE-R01,Sweden Region 01,Metropolitan,2100,18,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5,0.8571428571428571,116666.66666666667
+62,8,SWE-R02,Sweden Region 02,Urban,1575,13,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5,0.8253968253968254,121153.84615384616
+63,8,SWE-R03,Sweden Region 03,Mixed,1050,9,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5,0.8571428571428571,116666.66666666667
+64,8,SWE-R04,Sweden Region 04,Rural,525,4,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5,0.7619047619047619,131250.0
+65,8,SWE-R05,Sweden Region 05,Metropolitan,2100,18,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5,0.8571428571428571,116666.66666666667
+66,8,SWE-R06,Sweden Region 06,Urban,1575,13,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5,0.8253968253968254,121153.84615384616
+67,8,SWE-R07,Sweden Region 07,Mixed,1050,9,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5,0.8571428571428571,116666.66666666667
+68,8,SWE-R08,Sweden Region 08,Rural,525,4,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5,0.7619047619047619,131250.0
+69,9,NOR-R01,Norway Region 01,Metropolitan,1100,19,NOR,Norway,European Region,High income,True,False,Beveridge,5.5,1.7272727272727273,57894.73684210526
+70,9,NOR-R02,Norway Region 02,Urban,825,14,NOR,Norway,European Region,High income,True,False,Beveridge,5.5,1.6969696969696968,58928.57142857143
+71,9,NOR-R03,Norway Region 03,Mixed,550,10,NOR,Norway,European Region,High income,True,False,Beveridge,5.5,1.8181818181818181,55000.0
+72,9,NOR-R04,Norway Region 04,Rural,275,5,NOR,Norway,European Region,High income,True,False,Beveridge,5.5,1.8181818181818181,55000.0
+73,9,NOR-R05,Norway Region 05,Metropolitan,1100,19,NOR,Norway,European Region,High income,True,False,Beveridge,5.5,1.7272727272727273,57894.73684210526
+74,9,NOR-R06,Norway Region 06,Urban,825,14,NOR,Norway,European Region,High income,True,False,Beveridge,5.5,1.6969696969696968,58928.57142857143
+75,9,NOR-R07,Norway Region 07,Mixed,550,10,NOR,Norway,European Region,High income,True,False,Beveridge,5.5,1.8181818181818181,55000.0
+76,9,NOR-R08,Norway Region 08,Rural,275,5,NOR,Norway,European Region,High income,True,False,Beveridge,5.5,1.8181818181818181,55000.0
+77,10,DNK-R01,Denmark Region 01,Metropolitan,1180,12,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9,1.0169491525423728,98333.33333333333
+78,10,DNK-R02,Denmark Region 02,Urban,885,9,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9,1.0169491525423728,98333.33333333333
+79,10,DNK-R03,Denmark Region 03,Mixed,590,6,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9,1.0169491525423728,98333.33333333333
+80,10,DNK-R04,Denmark Region 04,Rural,295,3,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9,1.0169491525423728,98333.33333333333
+81,10,DNK-R05,Denmark Region 05,Metropolitan,1180,12,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9,1.0169491525423728,98333.33333333333
+82,10,DNK-R06,Denmark Region 06,Urban,885,9,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9,1.0169491525423728,98333.33333333333
+83,10,DNK-R07,Denmark Region 07,Mixed,590,6,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9,1.0169491525423728,98333.33333333333
+84,10,DNK-R08,Denmark Region 08,Rural,295,3,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9,1.0169491525423728,98333.33333333333
+85,11,FIN-R01,Finland Region 01,Metropolitan,1120,47,FIN,Finland,European Region,High income,True,True,Beveridge,5.6,4.196428571428571,23829.787234042553
+86,11,FIN-R02,Finland Region 02,Urban,840,36,FIN,Finland,European Region,High income,True,True,Beveridge,5.6,4.285714285714286,23333.333333333332
+87,11,FIN-R03,Finland Region 03,Mixed,560,24,FIN,Finland,European Region,High income,True,True,Beveridge,5.6,4.285714285714286,23333.333333333332
+88,11,FIN-R04,Finland Region 04,Rural,280,12,FIN,Finland,European Region,High income,True,True,Beveridge,5.6,4.285714285714286,23333.333333333332
+89,11,FIN-R05,Finland Region 05,Metropolitan,1120,47,FIN,Finland,European Region,High income,True,True,Beveridge,5.6,4.196428571428571,23829.787234042553
+90,11,FIN-R06,Finland Region 06,Urban,840,36,FIN,Finland,European Region,High income,True,True,Beveridge,5.6,4.285714285714286,23333.333333333332
+91,11,FIN-R07,Finland Region 07,Mixed,560,24,FIN,Finland,European Region,High income,True,True,Beveridge,5.6,4.285714285714286,23333.333333333332
+92,11,FIN-R08,Finland Region 08,Rural,280,12,FIN,Finland,European Region,High income,True,True,Beveridge,5.6,4.285714285714286,23333.333333333332
+93,12,ESP-R01,Spain Region 01,Metropolitan,9680,161,ESP,Spain,European Region,High income,True,True,Beveridge,48.4,1.6632231404958677,60124.223602484475
+94,12,ESP-R02,Spain Region 02,Urban,7260,121,ESP,Spain,European Region,High income,True,True,Beveridge,48.4,1.6666666666666667,60000.0
+95,12,ESP-R03,Spain Region 03,Mixed,4840,81,ESP,Spain,European Region,High income,True,True,Beveridge,48.4,1.6735537190082643,59753.08641975309
+96,12,ESP-R04,Spain Region 04,Rural,2420,40,ESP,Spain,European Region,High income,True,True,Beveridge,48.4,1.6528925619834711,60500.0
+97,12,ESP-R05,Spain Region 05,Metropolitan,9680,161,ESP,Spain,European Region,High income,True,True,Beveridge,48.4,1.6632231404958677,60124.223602484475
+98,12,ESP-R06,Spain Region 06,Urban,7260,121,ESP,Spain,European Region,High income,True,True,Beveridge,48.4,1.6666666666666667,60000.0
+99,12,ESP-R07,Spain Region 07,Mixed,4840,81,ESP,Spain,European Region,High income,True,True,Beveridge,48.4,1.6735537190082643,59753.08641975309
+100,12,ESP-R08,Spain Region 08,Rural,2420,40,ESP,Spain,European Region,High income,True,True,Beveridge,48.4,1.6528925619834711,60500.0
+101,13,ITA-R01,Italy Region 01,Metropolitan,11800,183,ITA,Italy,European Region,High income,True,True,Beveridge,59.0,1.5508474576271185,64480.87431693989
+102,13,ITA-R02,Italy Region 02,Urban,8850,137,ITA,Italy,European Region,High income,True,True,Beveridge,59.0,1.5480225988700567,64598.540145985404
+103,13,ITA-R03,Italy Region 03,Mixed,5900,91,ITA,Italy,European Region,High income,True,True,Beveridge,59.0,1.5423728813559323,64835.16483516483
+104,13,ITA-R04,Italy Region 04,Rural,2950,46,ITA,Italy,European Region,High income,True,True,Beveridge,59.0,1.559322033898305,64130.434782608696
+105,13,ITA-R05,Italy Region 05,Metropolitan,11800,183,ITA,Italy,European Region,High income,True,True,Beveridge,59.0,1.5508474576271185,64480.87431693989
+106,13,ITA-R06,Italy Region 06,Urban,8850,137,ITA,Italy,European Region,High income,True,True,Beveridge,59.0,1.5480225988700567,64598.540145985404
+107,13,ITA-R07,Italy Region 07,Mixed,5900,91,ITA,Italy,European Region,High income,True,True,Beveridge,59.0,1.5423728813559323,64835.16483516483
+108,13,ITA-R08,Italy Region 08,Rural,2950,46,ITA,Italy,European Region,High income,True,True,Beveridge,59.0,1.559322033898305,64130.434782608696
+109,14,USA-R01,United States Region 01,Metropolitan,44907,868,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.932883514819516,51736.17511520737
+110,14,USA-R02,United States Region 02,Urban,33680,651,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.9328978622327793,51735.7910906298
+111,14,USA-R03,United States Region 03,Mixed,22453,434,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.932926557698303,51735.023041474655
+112,14,USA-R04,United States Region 04,Rural,11227,217,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.9328404738576648,51737.32718894009
+113,14,USA-R05,United States Region 05,Metropolitan,44907,868,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.932883514819516,51736.17511520737
+114,14,USA-R06,United States Region 06,Urban,33680,651,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.9328978622327793,51735.7910906298
+115,14,USA-R07,United States Region 07,Mixed,22453,434,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.932926557698303,51735.023041474655
+116,14,USA-R08,United States Region 08,Rural,11227,217,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.9328404738576648,51737.32718894009
+117,14,USA-R09,United States Region 09,Metropolitan,44907,868,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.932883514819516,51736.17511520737
+118,14,USA-R10,United States Region 10,Urban,33680,651,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.9328978622327793,51735.7910906298
+119,14,USA-R11,United States Region 11,Mixed,22453,434,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.932926557698303,51735.023041474655
+120,14,USA-R12,United States Region 12,Rural,11227,217,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8,1.9328404738576648,51737.32718894009
+121,15,CAN-R01,Canada Region 01,Metropolitan,8000,133,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0,1.6625,60150.375939849626
+122,15,CAN-R02,Canada Region 02,Urban,6000,100,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0,1.6666666666666667,60000.0
+123,15,CAN-R03,Canada Region 03,Mixed,4000,67,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0,1.675,59701.49253731343
+124,15,CAN-R04,Canada Region 04,Rural,2000,33,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0,1.6500000000000001,60606.06060606061
+125,15,CAN-R05,Canada Region 05,Metropolitan,8000,133,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0,1.6625,60150.375939849626
+126,15,CAN-R06,Canada Region 06,Urban,6000,100,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0,1.6666666666666667,60000.0
+127,15,CAN-R07,Canada Region 07,Mixed,4000,67,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0,1.675,59701.49253731343
+128,15,CAN-R08,Canada Region 08,Rural,2000,33,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0,1.6500000000000001,60606.06060606061
+129,16,AUS-R01,Australia Region 01,Metropolitan,5340,271,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7,5.074906367041199,19704.797047970478
+130,16,AUS-R02,Australia Region 02,Urban,4005,203,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7,5.068664169787765,19729.064039408866
+131,16,AUS-R03,Australia Region 03,Mixed,2670,135,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7,5.056179775280899,19777.777777777777
+132,16,AUS-R04,Australia Region 04,Rural,1335,68,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7,5.093632958801498,19632.352941176472
+133,16,AUS-R05,Australia Region 05,Metropolitan,5340,271,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7,5.074906367041199,19704.797047970478
+134,16,AUS-R06,Australia Region 06,Urban,4005,203,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7,5.068664169787765,19729.064039408866
+135,16,AUS-R07,Australia Region 07,Mixed,2670,135,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7,5.056179775280899,19777.777777777777
+136,16,AUS-R08,Australia Region 08,Rural,1335,68,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7,5.093632958801498,19632.352941176472
+137,17,NZL-R01,New Zealand Region 01,Metropolitan,1040,32,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2,3.0769230769230766,32500.0
+138,17,NZL-R02,New Zealand Region 02,Urban,780,24,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2,3.0769230769230766,32500.0
+139,17,NZL-R03,New Zealand Region 03,Mixed,520,16,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2,3.0769230769230766,32500.0
+140,17,NZL-R04,New Zealand Region 04,Rural,260,8,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2,3.0769230769230766,32500.0
+141,17,NZL-R05,New Zealand Region 05,Metropolitan,1040,32,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2,3.0769230769230766,32500.0
+142,17,NZL-R06,New Zealand Region 06,Urban,780,24,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2,3.0769230769230766,32500.0
+143,17,NZL-R07,New Zealand Region 07,Mixed,520,16,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2,3.0769230769230766,32500.0
+144,17,NZL-R08,New Zealand Region 08,Rural,260,8,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2,3.0769230769230766,32500.0
+145,18,JPN-R01,Japan Region 01,Metropolitan,24900,1704,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5,6.843373493975903,14612.676056338029
+146,18,JPN-R02,Japan Region 02,Urban,18675,1278,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5,6.843373493975903,14612.676056338029
+147,18,JPN-R03,Japan Region 03,Mixed,12450,852,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5,6.843373493975903,14612.676056338029
+148,18,JPN-R04,Japan Region 04,Rural,6225,426,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5,6.843373493975903,14612.676056338029
+149,18,JPN-R05,Japan Region 05,Metropolitan,24900,1704,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5,6.843373493975903,14612.676056338029
+150,18,JPN-R06,Japan Region 06,Urban,18675,1278,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5,6.843373493975903,14612.676056338029
+151,18,JPN-R07,Japan Region 07,Mixed,12450,852,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5,6.843373493975903,14612.676056338029
+152,18,JPN-R08,Japan Region 08,Rural,6225,426,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5,6.843373493975903,14612.676056338029
+153,19,KOR-R01,South Korea Region 01,Metropolitan,10340,754,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7,7.2920696324951635,13713.527851458886
+154,19,KOR-R02,South Korea Region 02,Urban,7755,566,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7,7.2985170857511275,13701.413427561838
+155,19,KOR-R03,South Korea Region 03,Mixed,5170,377,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7,7.2920696324951635,13713.527851458886
+156,19,KOR-R04,South Korea Region 04,Rural,2585,189,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7,7.311411992263056,13677.248677248677
+157,19,KOR-R05,South Korea Region 05,Metropolitan,10340,754,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7,7.2920696324951635,13713.527851458886
+158,19,KOR-R06,South Korea Region 06,Urban,7755,566,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7,7.2985170857511275,13701.413427561838
+159,19,KOR-R07,South Korea Region 07,Mixed,5170,377,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7,7.2920696324951635,13713.527851458886
+160,19,KOR-R08,South Korea Region 08,Rural,2585,189,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7,7.311411992263056,13677.248677248677
+161,20,BRA-R01,Brazil Region 01,Metropolitan,84440,2533,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1,2.9997631454287066,33335.96525858666
+162,20,BRA-R02,Brazil Region 02,Urban,63330,1900,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1,3.0001579030475285,33331.57894736842
+163,20,BRA-R03,Brazil Region 03,Mixed,42220,1267,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1,3.000947418285173,33322.809786898186
+164,20,BRA-R04,Brazil Region 04,Rural,21110,633,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1,2.998578872572241,33349.13112164297
+165,21,MEX-R01,Mexico Region 01,Metropolitan,51880,1853,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7,3.571703932151118,27997.84133837021
+166,21,MEX-R02,Mexico Region 02,Urban,38910,1390,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7,3.5723464405037264,27992.805755395682
+167,21,MEX-R03,Mexico Region 03,Mixed,25940,926,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7,3.569776407093292,28012.958963282937
+168,21,MEX-R04,Mexico Region 04,Rural,12970,463,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7,3.569776407093292,28012.958963282937
+169,22,TUR-R01,Türkiye Region 01,Metropolitan,34120,597,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3,1.749706916764361,57152.42881072027
+170,22,TUR-R02,Türkiye Region 02,Urban,25590,448,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3,1.7506838608831576,57120.53571428572
+171,22,TUR-R03,Türkiye Region 03,Mixed,17060,299,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3,1.7526377491207503,57056.85618729097
+172,22,TUR-R04,Türkiye Region 04,Rural,8530,149,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3,1.7467760844079718,57248.32214765101
+173,23,CHN-R01,China Region 01,Metropolitan,564280,13480,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7,2.388884950733678,41860.53412462908
+174,23,CHN-R02,China Region 02,Urban,423210,10110,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7,2.388884950733678,41860.53412462908
+175,23,CHN-R03,China Region 03,Mixed,282140,6740,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7,2.388884950733678,41860.53412462908
+176,23,CHN-R04,China Region 04,Rural,141070,3370,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7,2.388884950733678,41860.53412462908
+177,24,ZAF-R01,South Africa Region 01,Metropolitan,25280,485,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2,1.918512658227848,52123.71134020619
+178,24,ZAF-R02,South Africa Region 02,Urban,18960,363,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2,1.9145569620253164,52231.40495867769
+179,24,ZAF-R03,South Africa Region 03,Mixed,12640,242,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2,1.9145569620253164,52231.40495867769
+180,24,ZAF-R04,South Africa Region 04,Rural,6320,121,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2,1.9145569620253164,52231.40495867769
+181,25,IND-R01,India Region 01,Metropolitan,575240,26297,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1,4.571483207009249,21874.73856333422
+182,25,IND-R02,India Region 02,Urban,431430,19723,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1,4.571541153837239,21874.46128885058
+183,25,IND-R03,India Region 03,Mixed,287620,13148,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1,4.571309366525277,21875.57042896258
+184,25,IND-R04,India Region 04,Rural,143810,6574,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1,4.571309366525277,21875.57042896258
+185,26,NGA-R01,Nigeria Region 01,Metropolitan,91160,1140,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9,1.2505484861781484,79964.91228070176
+186,26,NGA-R02,Nigeria Region 02,Urban,68370,855,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9,1.2505484861781484,79964.91228070176
+187,26,NGA-R03,Nigeria Region 03,Mixed,45580,570,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9,1.2505484861781484,79964.91228070176
+188,26,NGA-R04,Nigeria Region 04,Rural,22790,285,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9,1.2505484861781484,79964.91228070176
+189,27,KEN-R01,Kenya Region 01,Metropolitan,22120,619,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3,2.798372513562387,35735.056542810984
+190,27,KEN-R02,Kenya Region 02,Urban,16590,465,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3,2.8028933092224233,35677.41935483871
+191,27,KEN-R03,Kenya Region 03,Mixed,11060,310,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3,2.8028933092224233,35677.41935483871
+192,27,KEN-R04,Kenya Region 04,Rural,5530,155,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3,2.8028933092224233,35677.41935483871
+193,28,EGY-R01,Egypt Region 01,Metropolitan,45800,458,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5,1.0,100000.0
+194,28,EGY-R02,Egypt Region 02,Urban,34350,344,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5,1.0014556040756912,99854.6511627907
+195,28,EGY-R03,Egypt Region 03,Mixed,22900,229,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5,1.0,100000.0
+196,28,EGY-R04,Egypt Region 04,Rural,11450,114,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5,0.9956331877729259,100438.59649122808
+197,29,ETH-R01,Ethiopia Region 01,Metropolitan,51480,193,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7,0.37490287490287494,266735.7512953368
+198,29,ETH-R02,Ethiopia Region 02,Urban,38610,145,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7,0.37555037555037557,266275.8620689655
+199,29,ETH-R03,Ethiopia Region 03,Mixed,25740,97,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7,0.37684537684537683,265360.824742268
+200,29,ETH-R04,Ethiopia Region 04,Rural,12870,48,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7,0.372960372960373,268125.0
+201,30,UGA-R01,Uganda Region 01,Metropolitan,19480,162,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7,0.8316221765913758,120246.91358024691
+202,30,UGA-R02,Uganda Region 02,Urban,14610,122,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7,0.8350444900752909,119754.09836065574
+203,30,UGA-R03,Uganda Region 03,Mixed,9740,81,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7,0.8316221765913758,120246.91358024691
+204,30,UGA-R04,Uganda Region 04,Rural,4870,41,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7,0.8418891170431212,118780.48780487805
+205,31,MWI-R01,Malawi Region 01,Metropolitan,8440,110,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1,1.3033175355450237,76727.27272727272
+206,31,MWI-R02,Malawi Region 02,Urban,6330,82,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1,1.2954186413902053,77195.12195121951
+207,31,MWI-R03,Malawi Region 03,Mixed,4220,55,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1,1.3033175355450237,76727.27272727272
+208,31,MWI-R04,Malawi Region 04,Rural,2110,27,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1,1.2796208530805686,78148.14814814815
+209,32,RWA-R01,Rwanda Region 01,Metropolitan,5600,22,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0,0.3928571428571429,254545.45454545456
+210,32,RWA-R02,Rwanda Region 02,Urban,4200,16,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0,0.38095238095238093,262500.0
+211,32,RWA-R03,Rwanda Region 03,Mixed,2800,11,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0,0.3928571428571429,254545.45454545456
+212,32,RWA-R04,Rwanda Region 04,Rural,1400,5,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0,0.35714285714285715,280000.0

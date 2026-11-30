@@ -1,0 +1,10 @@
+{
+  "performance_system_year_rows":1484,
+  "workforce_system_year_rows":1484,
+  "systems_with_2024_workforce":212,
+  "systems_with_2019_2022_2024_vacancy":212,
+  "systems_with_valid_vacancy_recovery_rate":203,
+  "systems_ranked":212,
+  "capacity_strain_method":"Equal-weight mean of five 0-100 min-max risk scores, normalised across 2024 systems",
+  "recovery_method":"(vacancy_2022 - vacancy_2024) \/ (vacancy_2022 - vacancy_2019); only calculated when 2022 > 2019"
+}

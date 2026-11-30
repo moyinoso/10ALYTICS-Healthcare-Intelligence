@@ -1,0 +1,15 @@
+# Streamlit app
+
+Copy `app.py` and `requirements.txt` into your existing project root — the same folder that contains `01_original_data`, `04_prepared_data`, `05_scripts`, and `06_analysis_outputs`.
+
+Install:
+```powershell
+py -m pip install -r requirements.txt
+```
+
+Run:
+```powershell
+py -m streamlit run app.py
+```
+
+The app expects the Phase 1 prepared files and Phase 2 analysis outputs to be in their existing folders. It does not require Power BI or DAX.

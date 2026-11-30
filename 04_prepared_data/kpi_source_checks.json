@@ -1,0 +1,18 @@
+{
+  "total_population_millions_country_reference": 4929.5,
+  "total_hospitals_health_system_dimension": 151188,
+  "mean_health_spend_per_capita_usd_performance_rows": 4761.475404312669,
+  "mean_icu_occupancy_pct_performance_rows": 75.01005727762802,
+  "mean_elective_wait_weeks_performance_rows": 12.372169811320756,
+  "performance_rows": 5936,
+  "workforce_rows": 1484,
+  "workforce_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ]
+}

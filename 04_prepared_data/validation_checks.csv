@@ -1,0 +1,15 @@
+check,status,detail
+country primary key,PASS,32 unique values; 0 missing
+date primary key,PASS,28 unique values; 0 missing
+health system primary key,PASS,212 unique values; 0 missing
+performance primary key,PASS,5936 unique values; 0 missing
+workforce primary key,PASS,1484 unique values; 0 missing
+health_system -> country,PASS,0 unmatched keys
+performance -> health_system,PASS,0 unmatched keys
+performance -> country,PASS,0 unmatched keys
+performance -> date,PASS,0 unmatched keys
+workforce -> health_system,PASS,0 unmatched keys
+workforce -> country,PASS,0 unmatched keys
+workforce -> date,PASS,0 unmatched keys
+performance/system country consistency,PASS,0 mismatches
+workforce/system country consistency,PASS,0 mismatches
