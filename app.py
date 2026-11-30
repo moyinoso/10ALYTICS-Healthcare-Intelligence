@@ -41,9 +41,9 @@ h1,h2,h3,h4,p,label{color:var(--ink);}
 h1{font-size:2.15rem !important;font-weight:680 !important;letter-spacing:-.04em;}
 h2,h3{font-weight:640 !important;letter-spacing:-.02em;}
 [data-testid="stCaptionContainer"] p{color:var(--muted) !important;}
- .kpi-card{height:100%;min-height:112px;box-sizing:border-box;background:linear-gradient(145deg,rgba(41,55,60,.72),rgba(34,46,51,.74));border:1px solid rgba(190,205,197,.09);border-radius:14px;padding:17px 18px 16px;box-shadow:0 12px 30px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.018);display:flex;flex-direction:column;justify-content:space-between;gap:12px;overflow:visible;}
+ .kpi-card{height:100%;height:112px;min-height:112px;box-sizing:border-box;background:linear-gradient(145deg,rgba(41,55,60,.72),rgba(34,46,51,.74));border:1px solid rgba(190,205,197,.09);border-radius:14px;padding:17px 18px 16px;box-shadow:0 12px 30px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.018);display:flex;flex-direction:column;justify-content:space-between;gap:12px;overflow:visible;}
 .kpi-label{color:#aebbb5;font-size:.86rem;font-weight:550;line-height:1.3;overflow-wrap:anywhere;}
-.kpi-value{color:#d4e0d9;font-weight:680;font-size:clamp(1.15rem,1.8vw,1.65rem);line-height:1.18;overflow-wrap:anywhere;word-break:normal;}
+.kpi-value{color:#d4e0d9;font-weight:680;font-size:clamp(1.05rem,1.65vw,1.5rem);line-height:1.18;white-space:normal;overflow-wrap:anywhere;word-break:normal;}
 @media(max-width:768px){.kpi-card{min-height:96px;padding:13px;}.kpi-value{font-size:1.15rem;}}
 
 [data-testid="stPlotlyChart"]{background:transparent !important;border:0 !important;border-radius:15px;padding:0 !important;box-shadow:0 15px 34px rgba(0,0,0,.19);overflow:hidden;}
@@ -306,11 +306,11 @@ if page == "Executive Overview":
     wait = safe_mean(p, "elective_wait_weeks")
 
     metric_row([
-        ("Total population", f"{pop_millions:,.1f}M"),
-        ("Total hospitals", f"{hospitals:,.0f}"),
-        ("Health expenditure per capita", f"${spend:,.2f}" if pd.notna(spend) else "N/A"),
-        ("Average ICU occupancy", f"{icu:,.2f}%" if pd.notna(icu) else "N/A"),
-        ("Elective waiting time", f"{wait:,.2f} weeks" if pd.notna(wait) else "N/A"),
+        ("Population", f"{pop_millions:,.1f}M"),
+        ("Hospitals", f"{hospitals:,.0f}"),
+        ("Health spend", f"${spend/1000:,.2f}k" if pd.notna(spend) else "N/A"),
+        ("ICU occupancy", f"{icu:,.1f}%" if pd.notna(icu) else "N/A"),
+        ("Wait time", f"{wait:,.1f} wk" if pd.notna(wait) else "N/A"),
     ])
 
     a, b = st.columns(2)
@@ -577,7 +577,7 @@ elif page == "Capacity Strain & Priorities":
         metric_row([
             ("Mean capacity strain", f"{pf['capacity_strain_index'].mean():.1f}/100"),
             ("Critical priority systems", f"{critical:,}"),
-            ("Highest strain system", str(pf.iloc[0]["system_name"])),
+            ("Top strain system", str(pf.iloc[0]["system_name"]).replace(" Region ", " R")),
         ])
         a, b = st.columns(2)
         with a:
