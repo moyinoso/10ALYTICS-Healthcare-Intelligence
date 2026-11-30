@@ -1,4 +1,5 @@
 from pathlib import Path
+from html import escape
 import pandas as pd
 import numpy as np
 import streamlit as st
@@ -40,9 +41,10 @@ h1,h2,h3,h4,p,label{color:var(--ink);}
 h1{font-size:2.15rem !important;font-weight:680 !important;letter-spacing:-.04em;}
 h2,h3{font-weight:640 !important;letter-spacing:-.02em;}
 [data-testid="stCaptionContainer"] p{color:var(--muted) !important;}
-[data-testid="stMetric"]{background:linear-gradient(145deg,rgba(41,55,60,.72),rgba(34,46,51,.74));border:1px solid rgba(190,205,197,.09);border-radius:14px;padding:17px 18px 15px;box-shadow:0 12px 30px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.018);min-height:108px;}
-[data-testid="stMetricLabel"] p{color:#aebbb5 !important;font-size:.82rem !important;font-weight:550 !important;}
-[data-testid="stMetricValue"]{color:#d4e0d9 !important;font-weight:680 !important;font-size:1.75rem !important;}
+ .kpi-card{height:100%;min-height:112px;box-sizing:border-box;background:linear-gradient(145deg,rgba(41,55,60,.72),rgba(34,46,51,.74));border:1px solid rgba(190,205,197,.09);border-radius:14px;padding:17px 18px 16px;box-shadow:0 12px 30px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.018);display:flex;flex-direction:column;justify-content:space-between;gap:12px;overflow:visible;}
+.kpi-label{color:#aebbb5;font-size:.86rem;font-weight:550;line-height:1.3;overflow-wrap:anywhere;}
+.kpi-value{color:#d4e0d9;font-weight:680;font-size:clamp(1.15rem,1.8vw,1.65rem);line-height:1.18;overflow-wrap:anywhere;word-break:normal;}
+@media(max-width:768px){.kpi-card{min-height:96px;padding:13px;}.kpi-value{font-size:1.15rem;}}
 
 [data-testid="stPlotlyChart"]{background:transparent !important;border:0 !important;border-radius:15px;padding:0 !important;box-shadow:0 15px 34px rgba(0,0,0,.19);overflow:hidden;}
 [data-testid="stPlotlyChart"] iframe{background:transparent !important;border-radius:15px;}
@@ -54,7 +56,7 @@ div.stButton>button:hover{background:#668078;border-color:rgba(190,211,201,.2);c
 .insight-heading{color:#a9beb3;font-weight:680;font-size:1rem;letter-spacing:.01em;margin-bottom:.25rem;}
 [data-testid="stVerticalBlockBorderWrapper"]{background:rgba(37,50,55,.58);border-color:var(--line) !important;border-radius:13px;box-shadow:0 12px 28px rgba(0,0,0,.15);}
 .block-container{padding-top:1.9rem;padding-bottom:3rem;max-width:1500px;}
-@media(max-width:768px){h1{font-size:1.8rem !important;}[data-testid="stMetric"]{padding:12px;min-height:95px;}[data-testid="stMetricValue"]{font-size:1.35rem !important;}}
+@media(max-width:768px){h1{font-size:1.8rem !important;}}
 </style>
 """, unsafe_allow_html=True)
 
@@ -246,10 +248,16 @@ def style_chart(fig):
     return fig
 
 def metric_row(items):
-    cols = st.columns(len(items))
+    cols = st.columns(len(items), gap="medium")
     for col, item in zip(cols, items):
-        label, value, *extra = item
-        col.metric(label=label, value=value, help=extra[0] if extra else None)
+        label, value, *_ = item
+        card = (
+            '<div class="kpi-card">'
+            f'<div class="kpi-label">{escape(str(label))}</div>'
+            f'<div class="kpi-value">{escape(str(value))}</div>'
+            '</div>'
+        )
+        col.markdown(card, unsafe_allow_html=True)
 
 def empty_note():
     st.info("No records match the selected filters. Try selecting more countries, phases or years.")
@@ -298,11 +306,11 @@ if page == "Executive Overview":
     wait = safe_mean(p, "elective_wait_weeks")
 
     metric_row([
-        ("Total population", f"{pop_millions:,.1f}M", "Selected systems, counted once; population stored in thousands."),
-        ("Total hospitals", f"{hospitals:,.0f}", "Static hospital count, counted once per system."),
-        ("Health expenditure per capita", f"${spend:,.2f}" if pd.notna(spend) else "N/A", "Mean across filtered quarterly performance records."),
-        ("Average ICU occupancy", f"{icu:,.2f}%" if pd.notna(icu) else "N/A", "Mean across filtered quarterly performance records."),
-        ("Elective waiting time", f"{wait:,.2f} weeks" if pd.notna(wait) else "N/A", "Mean across filtered quarterly performance records."),
+        ("Total population", f"{pop_millions:,.1f}M"),
+        ("Total hospitals", f"{hospitals:,.0f}"),
+        ("Health expenditure per capita", f"${spend:,.2f}" if pd.notna(spend) else "N/A"),
+        ("Average ICU occupancy", f"{icu:,.2f}%" if pd.notna(icu) else "N/A"),
+        ("Elective waiting time", f"{wait:,.2f} weeks" if pd.notna(wait) else "N/A"),
     ])
 
     a, b = st.columns(2)
@@ -344,7 +352,6 @@ if page == "Executive Overview":
     else:
         empty_note()
 
-    st.caption("Population and hospital totals use static system records. Other KPIs are means of filtered quarterly performance records.")
 
 elif page == "Healthcare Capacity":
     st.subheader("Healthcare Capacity")
@@ -553,14 +560,12 @@ elif page == "Pandemic Shock & Recovery":
             ],
             key="insight_recovery"
         )
-        st.caption("Workforce observations are annual Q4. Recovery is calculated only when 2022 vacancy exceeded the 2019 baseline. Values can be below 0% or above 100%.")
     else:
         empty_note()
 
 elif page == "Capacity Strain & Priorities":
     st.subheader("Capacity Strain & Priority Systems")
     st.write("Which healthcare systems may need the most attention?")
-    st.caption("Fixed reference: 2024 capacity strain and vacancy recovery comparison using 2019, 2022 and 2024. Country filter applies; Year and Phase filters do not recalculate this fixed index.")
 
     pf = priority_f.dropna(subset=["capacity_strain_index"]).copy()
     missing_recovery = pf["vacancy_recovery_rate_2022_2024"].isna()
